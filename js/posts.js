@@ -13,6 +13,19 @@
    ============================================================ */
 window.POSTS = [
   {
+    slug: "2026-09-05",
+    date: "2026-09-05",
+    dow: "SAT",
+    vol: "VOL. 031",
+    title: "Experience > Skills｜科技招聘转向经验优先，Netflix 迎来 Blockbuster 时刻",
+    source: "https://www.a16z.news/p/chart-of-the-week-experience-skills",
+    summary:
+      "科技招聘偏好从技能清单转向经验与判断力；YouTube 用户正成批离开 Netflix，周活与时长三年连降；零日漏洞利用时间将从 1 天缩向 1 分钟，网安板块被资本提前定价；数据中心半年多花的 $25B，正变成 30 万个蓝领岗位。",
+    chartCount: 16,
+    theme:
+      "本期四条主线——招聘标准（经验>技能）、流媒体变局（Netflix 的 Blockbuster 时刻）、网络安全（攻防进入分钟级）、AI 基建（数据中心=就业发动机）——共同勾勒出 AI 对劳动力市场、内容行业与安全格局的深度改写。",
+  },
+  {
     slug: "2026-08-22",
     date: "2026-08-22",
     dow: "SAT",
