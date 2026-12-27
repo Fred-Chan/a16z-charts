@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="VOL. 035 · Attention is All You Need｜注意力见顶，GPU 仍未过时 — a16z Charts of the Week 中文解读。本期共 11 张图表。" />
+    <title>VOL. 035 · Attention is All You Need｜注意力见顶，GPU 仍未过时 — Charts 中文站</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f7f4ee'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' font-weight='700' text-anchor='middle' fill='%23b23a2e'%3EC%3C/text%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="wrap">
+        <div class="masthead-row">
+          <a class="brand" href="/">Charts<span class="cn">中文图表简报</span></a>
+          <nav class="masthead-meta" aria-label="主导航">
+            <a href="/">期次归档</a>
+            <a href="/#about">关于</a>
+            <a href="https://www.a16z.news/p/charts-of-the-week-attention-is-all" target="_blank" rel="noopener noreferrer">a16z 原文 ↗</a>
+          </nav>
+        </div>
+      </div>
+      <div class="masthead-rule"></div>
+      <div class="masthead-rule thin"></div>
+    </header>
+
+    <main class="wrap article">
+      <nav class="crumbs">
+        <a href="/">归档</a>
+        <span class="sep">/</span>
+        <span>VOL. 035 · 2026-10-24</span>
+      </nav>
+
+      <article>
+        <header class="article-head">
+          <div class="kicker">VOL. 035 · 2026 年 10 月 24 日 · 周六</div>
+          <h1>注意力见顶，GPU 仍未过时<span class="en">Attention is All You Need</span></h1>
+          <p class="deck">本期四条主线——注意力（Netflix 增速降至约 12%、媒体消费每周约 26 小时见顶）、算力（GPU 租金全线高于年初、token 需求再跃升）、供给（电气设备产能反降、进口补缺口、工时涨得比人数快）、软件定价（网安股回调，市场要真实增长）——拼出一幅「需求狂飙、供给与注意力都跟不上」的图景。</p>
+          <div class="article-meta">
+            <span><strong>来源</strong>　<a href="https://www.a16z.news/p/charts-of-the-week-attention-is-all" target="_blank" rel="noopener noreferrer">a16z.news ↗</a></span>
+            <span><strong>图表</strong>　11 张</span>
+            <span><strong>原文发布</strong>　2026 年 10 月 23 日</span>
+          </div>
+        </header>
+
+        <div class="wrap-narrow prose">
+          <p>注意力正在成为最硬的约束：<strong>Netflix 营收增速降至略低于 12%，为 2021–22 年以来最低；美国每周媒体消费上限约 26 小时</strong>，内容竞争已是零和。与之相对，算力需求毫无见顶迹象——所有型号 GPU 的租金都高于年初，现价比 6 年折旧线高出 9%–143%。</p>
+          <p>供给端却跟不上：价格涨得最猛的电气设备，国内产能反而下降，缺口靠进口补；工厂靠拉长工时而非加人来增产。资本市场则开始向网安股要证据：股价涨了最高约 125%，营收增速却几乎没动，10 月以来回调比大盘更深。</p>
+        </div>
+
+        <section class="section">
+          <div class="wrap-narrow">
+            <div class="section-num">
+              <span class="num">01</span>
+              <h2>注意力就是一切：媒体消费见顶</h2>
+            </div>
+          <p class="insight">Netflix 营收增速降至略低于 12%，为 2021–22 年「见顶」争议以来最低；BCG 数据显示美国每周媒体消费上限约 26 小时，自封锁期峰值后温和下滑。</p>
+            <p>Netflix 的最新财报给「Blockbuster 时刻」的讨论又添了把火：它还在增长，但<strong>营收增速已降至略低于 12%，是 2021–22 年上一次被质疑见顶以来的最低水平</strong>。竞争不只来自其他流媒体，更来自短视频这种完全不同的媒介——当人们越来越没耐心看完整集剧集，谁来为越来越贵的高端流媒体买单？Netflix 自己的应对是做短视频、进军直播体育。</p>
+            <p>更根本的约束在注意力总量：BCG 的数据显示，美国每周媒体消费上限约为 26 小时，且自封锁期峰值后温和下滑。也就是说，内容与应用之间的竞争已经是零和博弈；近年的媒体增长很多来自「背景消费」——开车、办公时顺带听看，靠与别的活动叠加，把一天可消费的时长撑过 24 小时。</p>
+            <p>应用和内容越来越多，时间却只有这么多——这正是本期标题的意思：注意力就是一切。</p>
+          </div>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-10-24/01_netflix_revenue_growth_slowdown.jpg"
+                   alt="图表：Netflix 营收增速降至略低于 12%，为 2021–22 年以来最低" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 01</span>Netflix 营收增速降至略低于 12%：2021–22 年以来最低</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-attention-is-all" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-10-24/02_us_media_consumption_cap.jpg"
+                   alt="图表：美国每周媒体消费上限约 26 小时，封锁期峰值后温和下滑" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 02</span>美国媒体消费见顶：每周约 26 小时（BCG）</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-attention-is-all" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+          <div class="wrap-chart datapoints">
+              <div class="datapoint">
+                <div class="val">~12%</div>
+                <div class="lbl">Netflix 营收增速（2021–22 年以来最低）</div>
+              </div>
+              <div class="datapoint">
+                <div class="val">~26 小时</div>
+                <div class="lbl">美国每周媒体消费上限</div>
+              </div>
+              <div class="datapoint">
+                <div class="val">零和</div>
+                <div class="lbl">注意力竞争的当前格局</div>
+              </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="wrap-narrow">
+            <div class="section-num">
+              <span class="num">02</span>
+              <h2>GPU，仍未过时</h2>
+            </div>
+          <p class="insight">Ornn Data 显示包括最老的 A100 在内，所有型号 GPU 租金都高于年初；与 6 年直线折旧相比，现价高出 9%–143%；OpenRouter 的 token 消费在春季陡峭上拐后再次跃升。</p>
+            <p>在各种唱衰声中，先看一组硬数据：GPU 租金还在涨。Ornn Data 的序列里，<strong>包括最老的 A100 在内，每一款 GPU 的租金都高于年初</strong>——这对一种「一上市就该贬值」的资产来说，完全不合常理。</p>
+            <p>把现价与 6 年直线折旧的理论价格对比，差距更惊人：各型号现价高出折旧线 9% 到 143%。当然，老款 A100、H100 在更长周期里有相当长时间位于折旧线下方；但今年 4 月是个分水岭，此后需求陡然抬升。</p>
+            <p>需求侧同样印证：OpenRouter（只是全貌的一小片）的 token 消费在春季陡峭上拐，夏末短暂平台后近期再次跃升，开源与闭源模型都在指数增长，闭源模型上周还小幅夺回了份额。如果春季以来的状态是新常态，那么新常态对 GPU——哪怕是「太老」的 GPU——都相当友好。</p>
+          </div>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-10-24/03_gpu_rental_rates_climb.jpg"
+                   alt="图表：所有型号 GPU 租金均高于年初，包括最老的 A100" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 03</span>GPU 租金普涨：连最老的 A100 都高于年初（Ornn）</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-attention-is-all" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-10-24/04_gpu_price_vs_depreciation.jpg"
+                   alt="图表：GPU 现价比 6 年直线折旧理论价高出 9%–143%" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 04</span>现价 vs 6 年折旧线：高出 9%–143%</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-attention-is-all" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-10-24/05_openrouter_token_demand.jpg"
+                   alt="图表：OpenRouter token 消费春季陡峭上拐后再次跃升" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 05</span>token 消费：春季上拐，近期再跃升（OpenRouter）</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-attention-is-all" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+          <div class="wrap-chart datapoints">
+              <div class="datapoint">
+                <div class="val">全线上涨</div>
+                <div class="lbl">各型号 GPU 租金（相对年初）</div>
+              </div>
+              <div class="datapoint">
+                <div class="val">9%–143%</div>
+                <div class="lbl">现价高于 6 年折旧线的幅度</div>
+              </div>
+              <div class="datapoint">
+                <div class="val">4 月</div>
+                <div class="lbl">需求陡然抬升的分水岭</div>
+              </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="wrap-narrow">
+            <div class="section-num">
+              <span class="num">03</span>
+              <h2>用同样的家底，做更多的事</h2>
+            </div>
+          <p class="insight">电气设备价格涨得最猛，国内产能却在下降、产量小幅下滑；四类资本开支关键品类的进口增幅远超国内产量增幅；AI 基建相关行业的周工时涨幅大于人数涨幅，跳槽者工资增速比留任者高 5 个百分点。</p>
+            <p>AI 资本开支与再工业化有个不太起眼的特点：它很窄。需求与价格双双飙升时，供给的正常反应是扩产或提利用率，但美国制造业的实际回应参差不齐：计算机产能与利用率双升、产量大涨；通信设备产能大增但利用率下降；半导体只加产能不加利用率；而<strong>电气设备这个价格涨得最猛的品类，产能反而下降，国内产量小幅下滑</strong>——做开关柜的厂商面对历史性积压订单，基本选择了「这局我不跟」。</p>
+            <p>国内补不上，缺口只能靠进口：四类资本开支关键品类的进口增幅（按金额）都远超国内产量增幅。面对自铁路时代以来最大的基建浪潮，工业基础的回应大体是「用现有家底多做一点（有时还少做一点）」。</p>
+            <p>人也一样。ADP 数据显示，AI 基建相关行业的周工时大幅增长，涨幅超过其他行业、也超过本行业人数涨幅——厂商不是加人，而是让现有的人干更多。制造业工资普涨，跳槽者的工资增速比留任者高出整整 5 个百分点，这是典型的抢人竞价。AI 失业末日的喊声小了，但算力革命的瓶颈之一，竟然是招不到干活的人。</p>
+          </div>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-10-24/06_capacity_utilization_by_sector.jpg"
+                   alt="图表：四类 AI 资本开支相关行业的产能与利用率变化，电气设备产能下降" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 06</span>产能与利用率：电气设备价格最猛、产能却在降</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-attention-is-all" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-10-24/07_imports_vs_domestic_production.jpg"
+                   alt="图表：四类关键品类进口增幅远超国内产量增幅" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 07</span>进口增幅远超国内产量增幅（四类关键品类）</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-attention-is-all" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-10-24/08_weekly_hours_ai_sectors.jpg"
+                   alt="图表：AI 基建相关行业周工时涨幅大于人数涨幅" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 08</span>周工时涨得比人数快：让现有的人干更多（ADP）</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-attention-is-all" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+          <div class="wrap-chart datapoints">
+              <div class="datapoint">
+                <div class="val">产能下降</div>
+                <div class="lbl">电气设备（价格涨幅最大的品类）</div>
+              </div>
+              <div class="datapoint">
+                <div class="val">进口 >> 国产</div>
+                <div class="lbl">四类关键品类的增幅对比</div>
+              </div>
+              <div class="datapoint">
+                <div class="val">+5pp</div>
+                <div class="lbl">跳槽者工资增速溢价（相对留任者）</div>
+              </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="wrap-narrow">
+            <div class="section-num">
+              <span class="num">04</span>
+              <h2>SaaS「拿出证据」时刻：网安股</h2>
+            </div>
+          <p class="insight">IGV 中的网安股今年表现仍强，但 10 月以来大幅回调、跌幅超过大盘；头部网安公司股价涨幅最高约 125%，营收增速却只提升了几个百分点甚至倒退；公司自报的 AI 指标里，Agent 流量 9 个月增长超 800%。</p>
+            <p>市场对 SaaS 的定价一直很挑剔：有真实或想象中顺风的软件表现强劲，其余则一路颠簸。网安是今年大部分时间里的明星品类，但过去几周光环褪色——<strong>IGV 中的网安股 10 月以来大幅回调，跌幅比大盘更深</strong>，尽管全年表现依然很好。</p>
+            <p>原因可能在于：想象中的顺风不再够用，市场开始要真实的顺风。而真实情况是，AI 带来的风险激增并未转化成营收加速——头部网安及相关公司的营收增速只提升了几个百分点，有些甚至倒退，与最高约 125% 的股价涨幅完全不成比例。Palo Alto Networks 是营收增速的异类，但其增长主要靠收购。</p>
+            <p>公司自报的 AI 指标倒是热闹：Agent 流量 9 个月增长超 800%，SentinelOne 的 Purple AI 与 Prompt Security ARR 增长约 200%。只是这些指标口径不统一、体量也还太小，撬不动整体营收。在「拿出证据」的市场里，网安和所有软件公司一样，很快就得证明自己。</p>
+          </div>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-10-24/09_cyber_stocks_selloff.jpg"
+                   alt="图表：IGV 网安股 10 月以来大幅回调，跌幅超过大盘" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 09</span>网安股 10 月以来回调：跌幅超过大盘（IGV）</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-attention-is-all" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-10-24/10_cyber_revenue_growth.jpg"
+                   alt="图表：头部网安公司股价涨幅最高约 125%，营收增速仅提升几个百分点" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 10</span>股价涨幅 vs 营收增速：后者几乎没动</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-attention-is-all" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-10-24/11_cyber_ai_kpis.jpg"
+                   alt="图表：网安公司自报 AI 指标，Agent 流量 9 个月增长超 800%" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 11</span>自报 AI 指标：Agent 流量 9 个月增长超 800%</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-attention-is-all" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+          <div class="wrap-chart datapoints">
+              <div class="datapoint">
+                <div class="val">10 月以来</div>
+                <div class="lbl">网安股大幅回调的起点</div>
+              </div>
+              <div class="datapoint">
+                <div class="val">~125%</div>
+                <div class="lbl">头部网安股最高涨幅（营收增速几乎没动）</div>
+              </div>
+              <div class="datapoint">
+                <div class="val">800%+</div>
+                <div class="lbl">Agent 流量增长（9 个月，公司自报）</div>
+              </div>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-row">
+          <div class="colophon">
+            <strong style="color: var(--ink); font-family: var(--serif-cn); font-weight: 700">关于本页</strong>
+            <p style="margin: 8px 0 0">图表与观点来自 a16z《Charts of the Week》，中文译介与解读为编辑部撰写，仅作非商业研究学习用途。</p>
+          </div>
+          <div><a href="/" style="color: var(--ink)">← 返回期次归档</a></div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/js/site.js"></script>
+  </body>
+</html>

@@ -13,6 +13,136 @@
    ============================================================ */
 window.POSTS = [
   {
+    slug: "2026-12-19",
+    date: "2026-12-19",
+    dow: "SAT",
+    vol: "VOL. 041",
+    title: "Fresh Data On Paid Consumer AI｜6.1% 的家庭在为 AI 付费，玩具店却先疯了",
+    source: "https://www.a16z.news/p/charts-of-the-break-peering-into",
+    summary:
+      "PNC 银行数据显示 6.1% 的美国家庭在为 AI 付费、不到一年翻倍，ChatGPT 独占付费家庭三分之二；专家宏观预测几乎全错，预测市场反而更准。旧金山办公室午餐强势回归，玩具专卖店销售涨约 23%、宝可梦卡跑赢 QQQ。",
+    chartCount: 24,
+    theme:
+      "2026 年收官期四条主线——消费级 AI 付费（6.1% 家庭付费、ChatGPT 独占三分之二）、预测之难（专家与抛硬币无异）、旧金山办公室午餐回归、玩具收藏品大爆发——AI 与人间烟火同框收官。",
+  },
+  {
+    slug: "2026-12-12",
+    date: "2026-12-12",
+    dow: "SAT",
+    vol: "VOL. 040",
+    title: "Agents Pay In Cache｜Agent 靠缓存付账，小企业吃上 AI 火箭燃料",
+    source: "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
+    summary:
+      "Agent 每周消耗的 token 已是人类约 10 倍，靠 93% 的缓存命中把价格打下近九成；采用 AI 的小企业首年平均多赚约 $47K，2025 年新用户加速最猛。初级招聘难有了新解释，美国人口则预计迎来 1900 年以来首次下降。",
+    chartCount: 17,
+    theme:
+      "本期四条主线——Agent 经济学（缓存让 token 便宜近九成）、小企业 AI（采用后营收加速）、初级招聘新解释（AI 简历淹没信号）、人口拐点（就业盈亏平衡点降至约 1.8 万）——共同指向一件事：AI 的需求与人口的供给，正在同时改写增长方程。",
+  },
+  {
+    slug: "2026-12-05",
+    date: "2026-12-05",
+    dow: "SAT",
+    vol: "VOL. 039",
+    title: "Situation Monitoring Is So Back｜刷 X 的时间涨了近四成，数据中心上了选票，Agent 黑五购物翻倍",
+    source: "https://www.a16z.news/p/charts-of-the-week-situation-monitoring",
+    summary:
+      "X 人均使用时长自 7 月起爬升，11 月底比年初高近 40%，「围观局势」强势回归，其他社媒原地踏步。数据中心上了中期选举的选票，但建设与工资都在涨；黑五 Agent 购物消费近乎翻倍，Unity 靠 AI 广告成被低估的赢家，GTA VI 首周末约卖出 4500 万份。",
+    chartCount: 16,
+    theme:
+      "本期五条主线——注意力回归 X、数据中心上选票但建设没停、Agent 购物翻倍、Unity 的 AI 广告、GTA VI 的现象级发售——勾勒出年末消费与注意力的真实流向。",
+  },
+  {
+    slug: "2026-11-21",
+    date: "2026-11-21",
+    dow: "SAT",
+    vol: "VOL. 038",
+    title: "There Is No Gen Z｜没有统一的 Gen Z，FAA 熔断里 AI 客服扛住了，Druck 说「我不玩了」",
+    source: "https://www.a16z.news/p/charts-of-the-week-there-is-no-gen",
+    summary:
+      "Gen Z 不是一代人，而是一堆被信息流拆散的微文化部落：靠政治观点猜国籍，Boomer 猜对约 42%，Gen Z 只有 29%。FAA 停飞熔断中，AI 客服在近 5 倍流量下守住约 80% 解决率；而 Druck 公开表示看不清未来 12 个月、选择「不玩了」，对冲基金已用罕见的科技股抛售投票。",
+    chartCount: 15,
+    theme:
+      "本期三条主线——世代（Gen Z 是微文化部落的集合）、出行（FAA 熔断中 AI 客服的压力测试与航班准点率的长期下滑）、市场（不确定性压顶，聪明钱夺路而逃）——共同指向分化与不确定。",
+  },
+  {
+    slug: "2026-11-07",
+    date: "2026-11-07",
+    dow: "SAT",
+    vol: "VOL. 037",
+    title: "Apple Skips Capex｜苹果跳过 Capex，群众（某种程度上）欢呼",
+    source: "https://www.a16z.news/p/charts-of-the-week-apple-skips-capex",
+    summary:
+      "苹果不投 AI 反成今年唯一跑赢指数的 Mag7：超大规模厂商 Capex 涨 6-9 倍，苹果的不升反降；iPhone 反弹、服务约 +13%，iPad 占比已不足 6%。Roblox 前 100 游戏超 80% 用 AI 工具且真有人玩；GLP-1 家庭食物支出第二年回升超基线；maxxing 搜索涨近 20 倍当选年度词汇。",
+    chartCount: 12,
+    theme:
+      "本期四条主线——苹果（跳过 Capex 反成赢家）、Roblox（AI 游戏真有人玩）、GLP-1（食物支出结构大迁移）、文化（maxxing 之年）——共同勾勒出「不花钱的赢家」与消费结构悄然改写的一周。",
+  },
+  {
+    slug: "2026-10-31",
+    date: "2026-10-31",
+    dow: "SAT",
+    vol: "VOL. 036",
+    title: "Job FUD Fades｜就业末日恐慌退潮，AI 引荐流量更值钱",
+    source: "https://www.a16z.news/p/charts-of-the-week-job-fud-fades",
+    summary:
+      "AI 抢饭碗的恐慌退潮：相关报道回落、AI 相关裁员公告全年最低，而工程师与软件岗位发布量同比涨约三成；AI 引荐的电商流量收入增幅约 +50%，Meta 广告价连涨两季；token 价跌、GPU 租金涨的 Rack Spread 成看空叙事中心，但底层数据样本小且有偏。",
+    chartCount: 15,
+    theme:
+      "本期三条主线——就业（AI 就业 FUD 退潮，技术岗位反而在涨）、电商（AI 引荐流量更值钱）、市场情绪（Rack Spread 与不可靠的 token 数据）——共同勾勒出 AI 从恐慌叙事转向真实账本的一周。",
+  },
+  {
+    slug: "2026-10-24",
+    date: "2026-10-24",
+    dow: "SAT",
+    vol: "VOL. 035",
+    title: "Attention is All You Need｜注意力见顶，GPU 仍未过时",
+    source: "https://www.a16z.news/p/charts-of-the-week-attention-is-all",
+    summary:
+      "Netflix 营收增速降至略低于 12%，美国媒体消费每周约 26 小时见顶，注意力竞争进入零和；所有型号 GPU 租金都高于年初，现价比 6 年折旧线高出 9%–143%；电气设备产能反降、进口补缺口；网安股股价大涨后营收增速没跟上，10 月以来回调深于大盘。",
+    chartCount: 11,
+    theme:
+      "本期四条主线——注意力（媒体消费见顶）、算力（GPU 租金全线上涨）、供给（产能与人力都跟不上）、软件定价（网安股要拿出真实增长）——拼出一幅「需求狂飙、供给与注意力都跟不上」的图景。",
+  },
+  {
+    slug: "2026-10-17",
+    date: "2026-10-17",
+    dow: "SAT",
+    vol: "VOL. 034",
+    title: "Agents Denied｜Agent 购物被拒之门外，TikTok Shop 的超级帕累托",
+    source: "https://www.a16z.news/p/this-week-in-charts-agents-denied",
+    summary:
+      "大型零售平台封堵 Agent 购物，Agent 收到的 403 响应份额自夏季以来约为原来的两倍，42% 的消费者完全不信任 AI 代买；TikTok Shop 头部 1% 卖家拿走约 60% 销售；芯片涨价后 PC 出货与 AI 债务发行双双回落；Z 世代收入比同龄千禧一代高 20–40%，信心却不再占优。",
+    chartCount: 17,
+    theme:
+      "本期四条主线——Agent 商业受阻（平台封堵、消费者不信任）、社交电商（TikTok Shop 的超级帕累托）、价格的自我修正（芯片与借贷双双涨价后需求回落）、代际财务（Z 世代更宽裕却更不乐观）——勾勒出 AI 改造消费与资本的摩擦面。",
+  },
+  {
+    slug: "2026-10-10",
+    date: "2026-10-10",
+    dow: "SAT",
+    vol: "VOL. 033",
+    title: "Are Prediction Markets Politically Biased?｜预测市场有政治偏见吗？",
+    source: "https://www.a16z.news/p/this-week-in-charts-are-prediction",
+    summary:
+      "预测市场提前约三周押对巴西大选，百年样本研究显示其基本无党派偏见。上市软件 Rule of X 升至约 23%、倍数却下滑，市场只为增长付费。盈利上修集中于能源与半导体硬件，全球呼叫中心就业则全面转负，成为 AI 替代的清晰样本。",
+    chartCount: 12,
+    theme:
+      "本期四条主线——预测市场基本无党派偏见、Rule of 40 作为估值标尺正在失效、利润继续流向「原子」而广度收窄、AI 真正打到了呼叫中心就业——共同描绘了一个市场只为增长与硬件付费、替代先在最标准化岗位发生的图景。",
+  },
+  {
+    slug: "2026-09-19",
+    date: "2026-09-19",
+    dow: "SAT",
+    vol: "VOL. 032",
+    title: "So Many Apps, So Little Time｜App 泛滥成灾，没人有空用",
+    source: "https://www.a16z.news/p/charts-of-the-week-so-many-apps-so",
+    summary:
+      "AI 编程让新 App 供给翻倍至翻四倍，下载与收入却基本停滞，真正受欢迎的是 AI 应用本身，付费渗透也才约 3%。新一代独角兽中位年龄降至 4 岁出头、营收曲线陡峭，老一代公司则批量关停，B2B SaaS 占四分之一以上。软件股在 Citrini 末日帖后震荡回升，马萨诸塞州创业成本全国最贵。",
+    chartCount: 13,
+    theme:
+      "本期四条主线——App 供给井喷但需求停滞（App-Slop）、新一代独角兽更年轻长得更快、Citrini 末日帖喊在软件股底部附近、马萨诸塞州创业成本全国最贵——共同指向 AI 供给侧狂飙、需求侧与旧周期公司承压的图景。",
+  },
+  {
     slug: "2026-09-05",
     date: "2026-09-05",
     dow: "SAT",

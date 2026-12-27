@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="VOL. 040 · Agents Pay In Cache｜Agent 靠缓存付账，小企业吃上 AI 火箭燃料 — a16z Charts of the Week 中文解读。本期共 17 张图表。" />
+    <title>VOL. 040 · Agents Pay In Cache｜Agent 靠缓存付账，小企业吃上 AI 火箭燃料 — Charts 中文站</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f7f4ee'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' font-weight='700' text-anchor='middle' fill='%23b23a2e'%3EC%3C/text%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="wrap">
+        <div class="masthead-row">
+          <a class="brand" href="/">Charts<span class="cn">中文图表简报</span></a>
+          <nav class="masthead-meta" aria-label="主导航">
+            <a href="/">期次归档</a>
+            <a href="/#about">关于</a>
+            <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">a16z 原文 ↗</a>
+          </nav>
+        </div>
+      </div>
+      <div class="masthead-rule"></div>
+      <div class="masthead-rule thin"></div>
+    </header>
+
+    <main class="wrap article">
+      <nav class="crumbs">
+        <a href="/">归档</a>
+        <span class="sep">/</span>
+        <span>VOL. 040 · 2026-12-12</span>
+      </nav>
+
+      <article>
+        <header class="article-head">
+          <div class="kicker">VOL. 040 · 2026 年 12 月 12 日 · 周六</div>
+          <h1>Agent 靠缓存付账，小企业吃上 AI 火箭燃料<span class="en">Agents Pay In Cache</span></h1>
+          <p class="deck">本期四条主线——Agent 经济学（缓存让 token 便宜近九成）、小企业 AI（采用后营收加速，2025 年新用户最猛）、初级招聘新解释（AI 简历泛滥淹没信号）、人口拐点（美国就业盈亏平衡点降至约 1.8 万）——共同指向一件事：AI 的需求与人口的供给，正在同时改写增长方程。</p>
+          <div class="article-meta">
+            <span><strong>来源</strong>　<a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">a16z.news ↗</a></span>
+            <span><strong>图表</strong>　17 张</span>
+            <span><strong>原文发布</strong>　2026 年 12 月 11 日</span>
+          </div>
+        </header>
+
+        <div class="wrap-narrow prose">
+          <p>今年 token 市场最反直觉的一幕是：<strong>价格在跌，需求却在爆炸</strong>。OpenRouter 的数据显示，Agent 每周消耗的 token 已是人类的约 10 倍，占全部 token 的近八成——而它们之所以烧得起，是因为 93% 的输入 token 读的是便宜得多的缓存。缓存，就是 Agent 经济学的地基。</p>
+          <p>与此同时，AI 的红利开始落到小企业账上：采用 AI 的小企业第一年平均多赚约 4.7 万美元，2025 年才上车的那批反而加速最快。而在劳动力市场另一端，初级岗位难找有了新解释——不是 AI 抢了工作，而是 AI 写的简历淹没了信号；更深层的是，美国人口即将迎来 1900 年以来首次下降，维持低失业所需的月增就业只剩约 1.8 万。</p>
+        </div>
+
+        <section class="section">
+          <div class="wrap-narrow">
+            <div class="section-num">
+              <span class="num">01</span>
+              <h2>Agent 靠缓存付账：token 便宜九成，需求涨十倍</h2>
+            </div>
+          <p class="insight">Agent 周 token 消耗约为人类 10 倍、占总量近 80%，但花费份额自 5 月起停在约 50%；93% 的 Agent 输入 token 来自缓存，Agent token 价格年内跌近 90%。</p>
+            <p>先看大盘：Ornn Data 与 OpenRouter 的数据显示，年内 token 支出涨约 300%、消耗量涨约 1,000%，除最老旧的 A100 外 GPU 租金普遍上涨，而混合 token 单价反而下跌约 30%。单看这组「价差」容易得出悲观结论，但 a16z 提醒：数据代表性还不够，真正的主线藏在需求结构里。</p>
+            <p>结构的变化发生在 7 月底：<strong>Agent 取代人类，成为 token 的头号消费者</strong>。Agent 早在 2 月就已反超人类，7 月最后一周起更是从人类需求的约 3 倍在一个月内冲到约 7 倍，如今约为 10 倍。Agent 要跑多轮循环、层层叠加上下文，每次从零生成既慢又贵——解法是缓存：OpenRouter 估计 Agent 输入 token 中 93%（且还在上升）读自缓存，人类只有约 28%。</p>
+            <p>结果是 Agent 占了近 80% 的 token，却只占约 50% 的花费和 21% 的生成次数——它们用海量便宜 token 换取自主完成长任务。年内 Agent token 价格跌近 90%（人类约跌 50%），其中约 32 个百分点的折扣来自缓存。a16z 的判断是：这不是模型层衰退的信号，而是教科书式的杰文斯悖论——缓存让 token 便宜到 Agent 从「用不起」变成「随便用」，需求曲线整体外移。任务成本图也印证了这一点：媒体生成这类需要人类品味介入的活最贵，分类、调试、嵌入这类可自动化的活最便宜。</p>
+          </div>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-12-12/01_token_spend_gpu_prices.jpg"
+                   alt="图表：年内 token 支出涨约300%、消耗涨约1000%，GPU租金普遍上涨而混合token单价下跌" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 01</span>大盘全景：token 支出与消耗暴涨，GPU 变贵、token 单价反降</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-12-12/02_agents_vs_humans_tokens.jpg"
+                   alt="折线图：Agent 每周 token 消耗约为人类的10倍，7月底起加速拉开" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 02</span>Agent vs 人类周 token 消耗：7 月底起飞，如今约 10 倍</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-12-12/03_agentic_cache_share.jpg"
+                   alt="图表：Agent 输入 token 中93%读自缓存，人类约28%" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 03</span>缓存占比：Agent 93% 靠缓存，人类仅约 28%</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-12-12/04_agents_token_spend_share.jpg"
+                   alt="图表：Agent 占近80% token、约50%花费、21%生成次数" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 04</span>Agent 占近八成 token、约五成花费、两成生成</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-12-12/05_agentic_token_price_drop.jpg"
+                   alt="图表：Agent token 价格年内跌近90%，缓存贡献约32个百分点折扣" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 05</span>Agent token 价格年内跌近九成，缓存功不可没</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-12-12/06_token_cost_by_task.jpg"
+                   alt="气泡图：各任务领域的 token 成本，媒体生成最贵、分类调试等最便宜" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 06</span>各任务 token 成本：媒体生成最贵，自动化活最便宜</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+          <div class="wrap-chart datapoints">
+              <div class="datapoint">
+                <div class="val">~10x</div>
+                <div class="lbl">Agent 周 token 消耗（相对人类）</div>
+              </div>
+              <div class="datapoint">
+                <div class="val">93%</div>
+                <div class="lbl">Agent 输入 token 来自缓存</div>
+              </div>
+              <div class="datapoint">
+                <div class="val">-90%</div>
+                <div class="lbl">Agent token 价格年内跌幅</div>
+              </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="wrap-narrow">
+            <div class="section-num">
+              <span class="num">02</span>
+              <h2>小企业吃上 AI 火箭燃料</h2>
+            </div>
+          <p class="insight">采用 AI 的小企业营收几乎立刻加速，18 个月时超额增长约 7%；第一年平均多赚约 $47K，18 个月累计 $78,300；2025 年新采用者四个月内从约 5% 冲到约 18%。</p>
+            <p>JPMorganChase 的小企业数据给出了少见的因果味证据：采用 AI 的小企业，营收几乎立刻相对对照组开始加速，到第 18 个月超额增长约 7%——当然，支出也涨得差不多，只是波动更小。</p>
+            <p>换算成钱：<strong>平均每家采用 AI 的小企业第一年多赚约 4.7 万美元</strong>，18 个月累计约 78,300 美元，且最后六个月的贡献比头六个月高 72%——收益不是一次性的，还在加速。</p>
+            <p>最有意思的是后来者居上：2025 年才采用 AI 的那批小企业，前六个月与 2023、2024 年批次不相上下，随后四个月内平均营收增幅从约 5% 冲到约 18%，速度接近早期采用者的 4 倍。工具更成熟、用户更熟练，后上车反而跑得更快。</p>
+          </div>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-12-12/07_smb_ai_revenue_lift.jpg"
+                   alt="折线图：采用AI的小企业营收相对对照组加速，18个月超额增长约7%" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 07</span>采用 AI 后小企业营收加速，18 个月超额约 7%</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-12-12/08_smb_ai_added_revenue.jpg"
+                   alt="图表：采用AI的小企业第一年平均新增营收约4.7万美元，18个月累计7.83万美元" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 08</span>平均新增营收：首年约 $47K，18 个月累计 $78.3K</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-12-12/09_smb_ai_2025_cohort.jpg"
+                   alt="折线图：2025年采用AI的小企业营收增幅四个月内从约5%冲到约18%" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 09</span>2025 年新采用者最猛：四个月从约 5% 冲到约 18%</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+          <div class="wrap-chart datapoints">
+              <div class="datapoint">
+                <div class="val">~$47K</div>
+                <div class="lbl">采用 AI 小企业首年平均新增营收</div>
+              </div>
+              <div class="datapoint">
+                <div class="val">$78,300</div>
+                <div class="lbl">18 个月累计新增营收</div>
+              </div>
+              <div class="datapoint">
+                <div class="val">5% → 18%</div>
+                <div class="lbl">2025 批次四个月营收增幅跃升</div>
+              </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="wrap-narrow">
+            <div class="section-num">
+              <span class="num">03</span>
+              <h2>初级招聘难的另一种解释：AI 简历淹没信号</h2>
+            </div>
+          <p class="insight">LinkedIn 新增文本逾四成被判定为 AI 生成，在线申请渠道的招聘份额自 2023 年高点下降约 18%；只有初级岗位的「防御性筛选」明显增加。</p>
+            <p>初级岗位难找，a16z 此前更倾向于远程办公与「在职老化」的解释。最新研究提出第三种可能：<strong>问题不在 AI 抢工作，而在 AI 写简历</strong>。申请材料被 AI 批量美化后，企业从海量「申请垃圾」里捞不到信号，于是更依赖熟人网络招聘——而初级求职者恰恰最缺网络。</p>
+            <p>证据有两条：LinkedIn 新增文本中逾 40% 被判定为 AI 生成，与此同时在线申请渠道占招聘的份额自 2023 年高点下降约 18%。过去一份用心的简历或求职信至少能传递「这个人认真」的信号，如今这种信号被 AI 稀释到一文不值。</p>
+            <p>Glassdoor 数据还显示，只有初级岗位出现了「防御性筛选」的明显上升——初筛之后追加更多线下面试。企业花更多时间当面验人，正是对线上信号失效的理性反应。</p>
+          </div>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-12-12/10_ai_linkedin_online_hiring.jpg"
+                   alt="图表：LinkedIn新增文本逾四成疑似AI生成，在线申请招聘份额下降" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 10</span>AI 文本逾四成，在线申请招聘份额自 2023 年回落</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-12-12/11_entry_level_defensive_screening.jpg"
+                   alt="图表：初级岗位线下面试等防御性筛选明显增加，其他层级无此现象" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 11</span>只有初级岗位在加码线下面试等防御性筛选</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+          <div class="wrap-chart datapoints">
+              <div class="datapoint">
+                <div class="val">>40%</div>
+                <div class="lbl">LinkedIn 新增文本疑似 AI 生成</div>
+              </div>
+              <div class="datapoint">
+                <div class="val">-18%</div>
+                <div class="lbl">在线申请招聘份额（自 2023 高点）</div>
+              </div>
+              <div class="datapoint">
+                <div class="val">仅初级</div>
+                <div class="lbl">防御性筛选上升的岗位层级</div>
+              </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="wrap-narrow">
+            <div class="section-num">
+              <span class="num">04</span>
+              <h2>不招人也不失业：人口拐点下的低 churn 市场</h2>
+            </div>
+          <p class="insight">招聘、离职、辞职率自 2024 年一季度起均低于长期均值；2026 年起美国人口预计迎来 1900 年以来首次下降，就业盈亏平衡点降至约 1.8 万/月；数据中心建设支出已接近多户住宅。</p>
+            <p>眼下的美国劳动力市场有个怪象：新增就业很少，失业率却很低。答案是低流动——招聘率、离职率、辞职率自 2024 年一季度起全都低于长期均值，没人招人、没人裁人、没人跳槽。有工作的人很安全，门外的人（比如应届生）则更难挤进来。</p>
+            <p>深层原因是人口。PNC Economics 预计，<strong>2026 年起美国将迎来 1900 年以来首次人口下降</strong>：出生率走低、移民收紧，65 岁以上人口占比已在 2025 年超过 16 岁以下，且差距还会扩大。劳动年龄人口不增长，维持低失业所需的月增就业——「就业盈亏平衡点」——已降到约 1.8 万，为非衰退期最低。以后看到疲软的就业数据，不必再大惊小怪。</p>
+            <p>但代价在增长端：过去一个多世纪，增长靠「人变多 + 人变强」双引擎，约三分之一来自劳动力扩张。如今只剩生产率一个引擎，还要养活越来越多的退休人口——这正是 a16z 为数据中心辩护的逻辑：单户住宅建设支出持续下滑、多户住宅持平，数据中心支出却陡峭上冲，已接近多户住宅、约为单户住宅的四分之一。人口不增长的社会不需要更多房子，但需要更多机器人和算力来扛活。</p>
+          </div>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-12-12/12_hiring_quits_separations.jpg"
+                   alt="折线图：招聘率、离职率、辞职率自2024年一季度起均低于长期均值" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 12</span>低 churn 市场：招聘、离职、辞职率齐低于均值</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-12-12/13_us_population_decline_forecast.jpg"
+                   alt="图表：2026年起美国人口预计迎来1900年以来首次下降" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 13</span>美国人口预计 2026 年起下降，1900 年以来首次</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-12-12/14_population_growth_components.jpg"
+                   alt="图表：美国人口增长构成，出生率下降与移民收紧拖累总人口" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 14</span>人口增长构成：低出生率与移民收紧双拖累</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-12-12/15_age_65plus_vs_under16.jpg"
+                   alt="图表：65岁以上人口占比2025年超过16岁以下，差距继续扩大" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 15</span>65+ 占比已超 16 岁以下，老龄化加速</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-12-12/16_employment_breakeven.jpg"
+                   alt="图表：美国就业盈亏平衡点降至每月约1.8万，为非衰退期最低" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 16</span>就业盈亏平衡点：每月约 1.8 万，非衰退期最低</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+            <figure class="figure wrap-chart">
+              <img src="../images/2026-12-12/17_datacenter_vs_housing_construction.jpg"
+                   alt="折线图：数据中心建设支出陡峭上冲接近多户住宅，单户住宅持续下滑" loading="lazy" width="800" />
+              <figcaption class="figcaption">
+                <span><span class="cap-label">Fig. 17</span>数据中心建设支出逼近多户住宅，住宅则在退潮</span>
+                <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
+              </figcaption>
+            </figure>
+          <div class="wrap-chart datapoints">
+              <div class="datapoint">
+                <div class="val">~1.8 万</div>
+                <div class="lbl">月增就业盈亏平衡点（PNC）</div>
+              </div>
+              <div class="datapoint">
+                <div class="val">2026</div>
+                <div class="lbl">美国人口预计转入下降</div>
+              </div>
+              <div class="datapoint">
+                <div class="val">≈多户住宅</div>
+                <div class="lbl">数据中心建设支出水平</div>
+              </div>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-row">
+          <div class="colophon">
+            <strong style="color: var(--ink); font-family: var(--serif-cn); font-weight: 700">关于本页</strong>
+            <p style="margin: 8px 0 0">图表与观点来自 a16z《Charts of the Week》，中文译介与解读为编辑部撰写，仅作非商业研究学习用途。</p>
+          </div>
+          <div><a href="/" style="color: var(--ink)">← 返回期次归档</a></div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/js/site.js"></script>
+  </body>
+</html>
