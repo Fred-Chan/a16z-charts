@@ -242,7 +242,7 @@ window.POSTS = [
     source: "https://www.a16z.news/p/charts-of-the-week-cycles-different",
     summary:
       "市场从轻资产向重资产迁移，能源、原材料、建筑领跑；机器人与物理 AI 在 2026 Q1 创下 160 亿美元的 VC 投资纪录，跃居第二大类别——上一轮的输家，成为这一轮的赢家。",
-    chartCount: 0,
+    chartCount: 16,
     theme:
       "每一轮技术周期都在重排产业座次，但剧本似曾相识：硬件与基础设施先行，软件与应用跟进。本期用文字与数据复盘这一逆转如何发生，以及它对创业者意味着什么。",
   },

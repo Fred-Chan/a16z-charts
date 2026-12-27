@@ -55,9 +55,6 @@
               <h2>Agent 靠缓存付账：token 便宜九成，需求涨十倍</h2>
             </div>
           <p class="insight">Agent 周 token 消耗约为人类 10 倍、占总量近 80%，但花费份额自 5 月起停在约 50%；93% 的 Agent 输入 token 来自缓存，Agent token 价格年内跌近 90%。</p>
-            <p>先看大盘：Ornn Data 与 OpenRouter 的数据显示，年内 token 支出涨约 300%、消耗量涨约 1,000%，除最老旧的 A100 外 GPU 租金普遍上涨，而混合 token 单价反而下跌约 30%。单看这组「价差」容易得出悲观结论，但 a16z 提醒：数据代表性还不够，真正的主线藏在需求结构里。</p>
-            <p>结构的变化发生在 7 月底：<strong>Agent 取代人类，成为 token 的头号消费者</strong>。Agent 早在 2 月就已反超人类，7 月最后一周起更是从人类需求的约 3 倍在一个月内冲到约 7 倍，如今约为 10 倍。Agent 要跑多轮循环、层层叠加上下文，每次从零生成既慢又贵——解法是缓存：OpenRouter 估计 Agent 输入 token 中 93%（且还在上升）读自缓存，人类只有约 28%。</p>
-            <p>结果是 Agent 占了近 80% 的 token，却只占约 50% 的花费和 21% 的生成次数——它们用海量便宜 token 换取自主完成长任务。年内 Agent token 价格跌近 90%（人类约跌 50%），其中约 32 个百分点的折扣来自缓存。a16z 的判断是：这不是模型层衰退的信号，而是教科书式的杰文斯悖论——缓存让 token 便宜到 Agent 从「用不起」变成「随便用」，需求曲线整体外移。任务成本图也印证了这一点：媒体生成这类需要人类品味介入的活最贵，分类、调试、嵌入这类可自动化的活最便宜。</p>
           </div>
             <figure class="figure wrap-chart">
               <img src="../images/2026-12-12/01_token_spend_gpu_prices.jpg"
@@ -67,6 +64,8 @@
                 <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
               </figcaption>
             </figure>
+            <div class="chart-note"><span class="note-label">中文解读</span>先看大盘：年内 token 支出涨约 300%、消耗量涨约 1,000%，除最老旧的 A100 外 GPU 租金普遍上涨，混合 token 单价反而下跌约 30%。a16z 提醒数据代表性还不够，真正的主线藏在需求结构里。</div>
+            <div class="chart-en"><span class="note-label">English · 原文</span><p>Year-to-date, spending is up ~300%, token consumption is up ~1,000%, and blended price/token is down ~30%.</p></div>
             <figure class="figure wrap-chart">
               <img src="../images/2026-12-12/02_agents_vs_humans_tokens.jpg"
                    alt="折线图：Agent 每周 token 消耗约为人类的10倍，7月底起加速拉开" loading="lazy" width="800" />
@@ -75,6 +74,8 @@
                 <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
               </figcaption>
             </figure>
+            <div class="chart-note"><span class="note-label">中文解读</span>结构变化发生在 7 月底：Agent 取代人类成为 token 头号消费者。Agent 2 月已反超人类，7 月最后一周起从人类需求的约 3 倍在一个月内冲到约 7 倍，如今约为 10 倍。</div>
+            <div class="chart-en"><span class="note-label">English · 原文</span><p>Agents actually surpassed humans back in February, but the real liftoff appears to happen during the last week of July.</p></div>
             <figure class="figure wrap-chart">
               <img src="../images/2026-12-12/03_agentic_cache_share.jpg"
                    alt="图表：Agent 输入 token 中93%读自缓存，人类约28%" loading="lazy" width="800" />
@@ -83,6 +84,8 @@
                 <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
               </figcaption>
             </figure>
+            <div class="chart-note"><span class="note-label">中文解读</span>Agent 要跑多轮循环、层层叠加上下文，每次从零生成既慢又贵，解法是缓存。OpenRouter 估计 Agent 输入 token 中 93%（且还在上升）读自缓存，人类只有约 28%。</div>
+            <div class="chart-en"><span class="note-label">English · 原文</span><p>OpenRouter estimates that 93% (and rising) of Agentic input tokens are read from cache, compared to ~28% for humans.</p></div>
             <figure class="figure wrap-chart">
               <img src="../images/2026-12-12/04_agents_token_spend_share.jpg"
                    alt="图表：Agent 占近80% token、约50%花费、21%生成次数" loading="lazy" width="800" />
@@ -91,6 +94,8 @@
                 <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
               </figcaption>
             </figure>
+            <div class="chart-note"><span class="note-label">中文解读</span>结果是 Agent 占了近 80% 的 token，却只占约 50% 的花费和 21% 的生成次数。它们用海量便宜 token 换取自主完成长任务，花费份额自 5 月起停在约 50%。</div>
+            <div class="chart-en"><span class="note-label">English · 原文</span><p>Agents are 79% of the tokens, but only 21% of the generations.</p></div>
             <figure class="figure wrap-chart">
               <img src="../images/2026-12-12/05_agentic_token_price_drop.jpg"
                    alt="图表：Agent token 价格年内跌近90%，缓存贡献约32个百分点折扣" loading="lazy" width="800" />
@@ -99,6 +104,8 @@
                 <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
               </figcaption>
             </figure>
+            <div class="chart-note"><span class="note-label">中文解读</span>年内 Agent token 价格跌近 90%，人类约跌 50%，其中约 32 个百分点的折扣来自缓存。a16z 判断这是杰文斯悖论：缓存让 token 便宜到 Agent 从用不起变成随便用。</div>
+            <div class="chart-en"><span class="note-label">English · 原文</span><p>YTD, agentic token pricing has dropped by almost 90%, while human keys have experienced declines of a mere ~50%.</p></div>
             <figure class="figure wrap-chart">
               <img src="../images/2026-12-12/06_token_cost_by_task.jpg"
                    alt="气泡图：各任务领域的 token 成本，媒体生成最贵、分类调试等最便宜" loading="lazy" width="800" />
@@ -107,6 +114,8 @@
                 <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
               </figcaption>
             </figure>
+            <div class="chart-note"><span class="note-label">中文解读</span>任务成本图印证了这一点：媒体生成这类需要人类品味介入的活最贵。分类、调试、嵌入这类可自动化的活最便宜，自动化程度越高、token 越不值钱。</div>
+            <div class="chart-en"><span class="note-label">English · 原文</span><p>Media generation remain the most costly AI endeavors, while more rote technical work are relatively cheap.</p></div>
           <div class="wrap-chart datapoints">
               <div class="datapoint">
                 <div class="val">~10x</div>
@@ -130,9 +139,6 @@
               <h2>小企业吃上 AI 火箭燃料</h2>
             </div>
           <p class="insight">采用 AI 的小企业营收几乎立刻加速，18 个月时超额增长约 7%；第一年平均多赚约 $47K，18 个月累计 $78,300；2025 年新采用者四个月内从约 5% 冲到约 18%。</p>
-            <p>JPMorganChase 的小企业数据给出了少见的因果味证据：采用 AI 的小企业，营收几乎立刻相对对照组开始加速，到第 18 个月超额增长约 7%——当然，支出也涨得差不多，只是波动更小。</p>
-            <p>换算成钱：<strong>平均每家采用 AI 的小企业第一年多赚约 4.7 万美元</strong>，18 个月累计约 78,300 美元，且最后六个月的贡献比头六个月高 72%——收益不是一次性的，还在加速。</p>
-            <p>最有意思的是后来者居上：2025 年才采用 AI 的那批小企业，前六个月与 2023、2024 年批次不相上下，随后四个月内平均营收增幅从约 5% 冲到约 18%，速度接近早期采用者的 4 倍。工具更成熟、用户更熟练，后上车反而跑得更快。</p>
           </div>
             <figure class="figure wrap-chart">
               <img src="../images/2026-12-12/07_smb_ai_revenue_lift.jpg"
@@ -142,6 +148,8 @@
                 <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
               </figcaption>
             </figure>
+            <div class="chart-note"><span class="note-label">中文解读</span>JPMorganChase 的小企业数据给出少见的因果味证据：采用 AI 的小企业营收几乎立刻相对对照组加速，到第 18 个月超额增长约 7%。支出也涨得差不多，只是波动更小。</div>
+            <div class="chart-en"><span class="note-label">English · 原文</span><p>For AI adopters, revenues started to increase almost immediately relative to the control group.</p></div>
             <figure class="figure wrap-chart">
               <img src="../images/2026-12-12/08_smb_ai_added_revenue.jpg"
                    alt="图表：采用AI的小企业第一年平均新增营收约4.7万美元，18个月累计7.83万美元" loading="lazy" width="800" />
@@ -150,6 +158,8 @@
                 <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
               </figcaption>
             </figure>
+            <div class="chart-note"><span class="note-label">中文解读</span>换算成钱：平均每家采用 AI 的小企业第一年多赚约 4.7 万美元，18 个月累计约 78,300 美元。最后六个月的贡献比头六个月高 72%，收益不是一次性的，还在加速。</div>
+            <div class="chart-en"><span class="note-label">English · 原文</span><p>Over the full 18-month period, average cumulative added revenue comes out to $78,300.</p></div>
             <figure class="figure wrap-chart">
               <img src="../images/2026-12-12/09_smb_ai_2025_cohort.jpg"
                    alt="折线图：2025年采用AI的小企业营收增幅四个月内从约5%冲到约18%" loading="lazy" width="800" />
@@ -158,6 +168,8 @@
                 <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
               </figcaption>
             </figure>
+            <div class="chart-note"><span class="note-label">中文解读</span>最有意思的是后来者居上：2025 年才采用 AI 的那批，前六个月与 2023、2024 年批次不相上下，随后四个月内平均营收增幅从约 5% 冲到约 18%。工具更成熟、用户更熟练，后上车反而跑得更快。</div>
+            <div class="chart-en"><span class="note-label">English · 原文</span><p>The average revenue change went from ~5% to ~18%(!) in just four months.</p></div>
           <div class="wrap-chart datapoints">
               <div class="datapoint">
                 <div class="val">~$47K</div>
@@ -181,9 +193,6 @@
               <h2>初级招聘难的另一种解释：AI 简历淹没信号</h2>
             </div>
           <p class="insight">LinkedIn 新增文本逾四成被判定为 AI 生成，在线申请渠道的招聘份额自 2023 年高点下降约 18%；只有初级岗位的「防御性筛选」明显增加。</p>
-            <p>初级岗位难找，a16z 此前更倾向于远程办公与「在职老化」的解释。最新研究提出第三种可能：<strong>问题不在 AI 抢工作，而在 AI 写简历</strong>。申请材料被 AI 批量美化后，企业从海量「申请垃圾」里捞不到信号，于是更依赖熟人网络招聘——而初级求职者恰恰最缺网络。</p>
-            <p>证据有两条：LinkedIn 新增文本中逾 40% 被判定为 AI 生成，与此同时在线申请渠道占招聘的份额自 2023 年高点下降约 18%。过去一份用心的简历或求职信至少能传递「这个人认真」的信号，如今这种信号被 AI 稀释到一文不值。</p>
-            <p>Glassdoor 数据还显示，只有初级岗位出现了「防御性筛选」的明显上升——初筛之后追加更多线下面试。企业花更多时间当面验人，正是对线上信号失效的理性反应。</p>
           </div>
             <figure class="figure wrap-chart">
               <img src="../images/2026-12-12/10_ai_linkedin_online_hiring.jpg"
@@ -193,6 +202,8 @@
                 <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
               </figcaption>
             </figure>
+            <div class="chart-note"><span class="note-label">中文解读</span>初级岗位难找的新解释：LinkedIn 新增文本逾 40% 被判定为 AI 生成，在线申请渠道占招聘的份额自 2023 年高点下降约 18%。申请材料被 AI 批量美化后，企业捞不到信号，更依赖熟人网络。</div>
+            <div class="chart-en"><span class="note-label">English · 原文</span><p>The share of “new LinkedIn text” classified as AI-written is upwards of 40%.</p></div>
             <figure class="figure wrap-chart">
               <img src="../images/2026-12-12/11_entry_level_defensive_screening.jpg"
                    alt="图表：初级岗位线下面试等防御性筛选明显增加，其他层级无此现象" loading="lazy" width="800" />
@@ -201,6 +212,8 @@
                 <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
               </figcaption>
             </figure>
+            <div class="chart-note"><span class="note-label">中文解读</span>Glassdoor 数据显示，只有初级岗位出现了「防御性筛选」的明显上升——初筛之后追加更多线下面试。企业花更多时间当面验人，正是对线上信号失效的理性反应。</div>
+            <div class="chart-en"><span class="note-label">English · 原文</span><p>Entry-level hires have experienced a substantial uptick in “defensive screening.”</p></div>
           <div class="wrap-chart datapoints">
               <div class="datapoint">
                 <div class="val">>40%</div>
@@ -224,9 +237,6 @@
               <h2>不招人也不失业：人口拐点下的低 churn 市场</h2>
             </div>
           <p class="insight">招聘、离职、辞职率自 2024 年一季度起均低于长期均值；2026 年起美国人口预计迎来 1900 年以来首次下降，就业盈亏平衡点降至约 1.8 万/月；数据中心建设支出已接近多户住宅。</p>
-            <p>眼下的美国劳动力市场有个怪象：新增就业很少，失业率却很低。答案是低流动——招聘率、离职率、辞职率自 2024 年一季度起全都低于长期均值，没人招人、没人裁人、没人跳槽。有工作的人很安全，门外的人（比如应届生）则更难挤进来。</p>
-            <p>深层原因是人口。PNC Economics 预计，<strong>2026 年起美国将迎来 1900 年以来首次人口下降</strong>：出生率走低、移民收紧，65 岁以上人口占比已在 2025 年超过 16 岁以下，且差距还会扩大。劳动年龄人口不增长，维持低失业所需的月增就业——「就业盈亏平衡点」——已降到约 1.8 万，为非衰退期最低。以后看到疲软的就业数据，不必再大惊小怪。</p>
-            <p>但代价在增长端：过去一个多世纪，增长靠「人变多 + 人变强」双引擎，约三分之一来自劳动力扩张。如今只剩生产率一个引擎，还要养活越来越多的退休人口——这正是 a16z 为数据中心辩护的逻辑：单户住宅建设支出持续下滑、多户住宅持平，数据中心支出却陡峭上冲，已接近多户住宅、约为单户住宅的四分之一。人口不增长的社会不需要更多房子，但需要更多机器人和算力来扛活。</p>
           </div>
             <figure class="figure wrap-chart">
               <img src="../images/2026-12-12/12_hiring_quits_separations.jpg"
@@ -236,6 +246,8 @@
                 <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
               </figcaption>
             </figure>
+            <div class="chart-note"><span class="note-label">中文解读</span>眼下美国劳动力市场的怪象：新增就业很少，失业率却很低。答案是低流动——招聘率、离职率、辞职率自 2024 年一季度起全都低于长期均值。没人招人、没人裁人、没人跳槽。</div>
+            <div class="chart-en"><span class="note-label">English · 原文</span><p>The hiring rate, separation rate, and the quit rate have all been running below their longer-term averages.</p></div>
             <figure class="figure wrap-chart">
               <img src="../images/2026-12-12/13_us_population_decline_forecast.jpg"
                    alt="图表：2026年起美国人口预计迎来1900年以来首次下降" loading="lazy" width="800" />
@@ -244,6 +256,8 @@
                 <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
               </figcaption>
             </figure>
+            <div class="chart-note"><span class="note-label">中文解读</span>PNC Economics 预计，2026 年起美国将迎来 1900 年以来首次人口下降。出生率走低、移民收紧，劳动年龄人口不再增长。</div>
+            <div class="chart-en"><span class="note-label">English · 原文</span><p>2026 and beyond are forecast to be the first general population declines in the US since 1900.</p></div>
             <figure class="figure wrap-chart">
               <img src="../images/2026-12-12/14_population_growth_components.jpg"
                    alt="图表：美国人口增长构成，出生率下降与移民收紧拖累总人口" loading="lazy" width="800" />
@@ -252,6 +266,8 @@
                 <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
               </figcaption>
             </figure>
+            <div class="chart-note"><span class="note-label">中文解读</span>人口增长的构成被双拖累：低出生率与移民收紧同时发力。过去一个多世纪增长靠「人变多 + 人变强」双引擎，如今只剩生产率一个引擎。</div>
+            <div class="chart-en"><span class="note-label">English · 原文</span><p>The country is getting older, and the population isn’t growing all that much (or at all).</p></div>
             <figure class="figure wrap-chart">
               <img src="../images/2026-12-12/15_age_65plus_vs_under16.jpg"
                    alt="图表：65岁以上人口占比2025年超过16岁以下，差距继续扩大" loading="lazy" width="800" />
@@ -260,6 +276,8 @@
                 <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
               </figcaption>
             </figure>
+            <div class="chart-note"><span class="note-label">中文解读</span>65 岁以上人口占比已在 2025 年超过 16 岁以下，且差距还会扩大。还要养活越来越多的退休人口，扛活的人占比却越来越小。</div>
+            <div class="chart-en"><span class="note-label">English · 原文</span><p>The share of 65+ yos passed 16-and-below in 2025.</p></div>
             <figure class="figure wrap-chart">
               <img src="../images/2026-12-12/16_employment_breakeven.jpg"
                    alt="图表：美国就业盈亏平衡点降至每月约1.8万，为非衰退期最低" loading="lazy" width="800" />
@@ -268,6 +286,8 @@
                 <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
               </figcaption>
             </figure>
+            <div class="chart-note"><span class="note-label">中文解读</span>维持低失业所需的月增就业——「就业盈亏平衡点」——已降到约 1.8 万，为非衰退期最低。以后看到疲软的就业数据，不必再大惊小怪。</div>
+            <div class="chart-en"><span class="note-label">English · 原文</span><p>PNC’s estimate for the breakeven is roughly 18K jobs.</p></div>
             <figure class="figure wrap-chart">
               <img src="../images/2026-12-12/17_datacenter_vs_housing_construction.jpg"
                    alt="折线图：数据中心建设支出陡峭上冲接近多户住宅，单户住宅持续下滑" loading="lazy" width="800" />
@@ -276,6 +296,8 @@
                 <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">来源：a16z ↗</a>
               </figcaption>
             </figure>
+            <div class="chart-note"><span class="note-label">中文解读</span>单户住宅建设支出持续下滑、多户住宅持平，数据中心支出却陡峭上冲，已接近多户住宅、约为单户住宅的四分之一。人口不增长的社会不需要更多房子，但需要更多算力来扛活。</div>
+            <div class="chart-en"><span class="note-label">English · 原文</span><p>Data center spending is going parabolic, such that it’s nearly equal to multifamily spend.</p></div>
           <div class="wrap-chart datapoints">
               <div class="datapoint">
                 <div class="val">~1.8 万</div>
